@@ -1,0 +1,11 @@
+{
+  "metaEdProject": {
+    "description": "Validation API Extension",
+    "projectVersion": "2.0.0",
+    "projectName": "EdFiX",
+    "projectExtension": "ValidationAPI"
+  },
+  "scripts": {
+    "start": "pushd .. && npm start && popd"
+  }
+}

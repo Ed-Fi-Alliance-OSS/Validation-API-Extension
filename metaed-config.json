@@ -1,0 +1,30 @@
+{
+  "metaEdConfiguration": {
+    "pluginConfigDirectories": [],
+    "projects": [
+      {
+        "description": "Ed-Fi Unifying Data Model",
+        "projectVersion": "6.2.0",
+        "projectName": "Ed-Fi",
+        "projectExtension": "",
+        "namespaceName": "EdFi"
+      },
+      {
+        "description": "Validation API",
+        "projectVersion": "2.0.0",
+        "projectName": "EdFiX",
+        "projectExtension": "ValidationAPI",
+        "namespaceName": "EdFiX"
+      }
+    ],
+    "deployDirectory": "",
+    "defaultPluginTechVersion": "7.3",
+    "pluginTechVersion": {},
+    "allianceMode": true,
+    "projectPaths": [
+      "./node_modules/@edfi/ed-fi-model-6.2",
+      "./package"
+    ],
+    "artifactDirectory": "./MetaEdOutput"
+  }
+}

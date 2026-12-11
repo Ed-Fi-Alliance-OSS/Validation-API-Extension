@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+
+// This is an incomplete placeholder, created for initial testing of the GitHub Actions workflow.
+// Delete this comment once a real entity has been defined.
+Domain Entity ValidationResult
+    documentation "TBD"
+    integer ResultSequenceNumber
+        documentation "TBD"
+        is part of identity
+    domain entity EdFi.Student
+        documentation "TBD"
+        is optional
