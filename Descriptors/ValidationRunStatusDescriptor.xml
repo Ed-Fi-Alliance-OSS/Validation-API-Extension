@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InterchangeDescriptors xmlns="http://ed-fi.org/6.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ed-fi.org/6.2.0 ../package/MetaEdOutput/EdFiX/Interchange/ValidationAPI-Interchange-Descriptors-Extension.xsd">
+  <ValidationRunStatusDescriptor>
+    <CodeValue>Running</CodeValue>
+    <ShortDescription>Running</ShortDescription>
+    <Description>The run has started and has not finished.</Description>
+    <Namespace>uri://ed-fi.org/ValidationRunStatusDescriptor</Namespace>
+  </ValidationRunStatusDescriptor>
+  <ValidationRunStatusDescriptor>
+    <CodeValue>Finished</CodeValue>
+    <ShortDescription>Finished</ShortDescription>
+    <Description>The run completed, and its results are available.</Description>
+    <Namespace>uri://ed-fi.org/ValidationRunStatusDescriptor</Namespace>
+  </ValidationRunStatusDescriptor>
+  <ValidationRunStatusDescriptor>
+    <CodeValue>Stopped-Manual</CodeValue>
+    <ShortDescription>Stopped-Manual</ShortDescription>
+    <Description>The run was stopped by a person before it completed.</Description>
+    <Namespace>uri://ed-fi.org/ValidationRunStatusDescriptor</Namespace>
+  </ValidationRunStatusDescriptor>
+  <ValidationRunStatusDescriptor>
+    <CodeValue>Stopped-Error</CodeValue>
+    <ShortDescription>Stopped-Error</ShortDescription>
+    <Description>The run stopped before it completed because of an error.</Description>
+    <Namespace>uri://ed-fi.org/ValidationRunStatusDescriptor</Namespace>
+  </ValidationRunStatusDescriptor>
+  <ValidationRunStatusDescriptor>
+    <CodeValue>Invalidated</CodeValue>
+    <ShortDescription>Invalidated</ShortDescription>
+    <Description>The run's results are wrong, for example because of an error in a rule's logic, and should be ignored.</Description>
+    <Namespace>uri://ed-fi.org/ValidationRunStatusDescriptor</Namespace>
+  </ValidationRunStatusDescriptor>
+</InterchangeDescriptors>

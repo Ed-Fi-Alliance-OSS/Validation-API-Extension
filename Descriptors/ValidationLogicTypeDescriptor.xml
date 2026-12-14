@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InterchangeDescriptors xmlns="http://ed-fi.org/6.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ed-fi.org/6.2.0 ../package/MetaEdOutput/EdFiX/Interchange/ValidationAPI-Interchange-Descriptors-Extension.xsd">
+  <ValidationLogicTypeDescriptor>
+    <CodeValue>SQL</CodeValue>
+    <ShortDescription>SQL</ShortDescription>
+    <Description>The validation logic is a SQL query.</Description>
+    <Namespace>uri://ed-fi.org/ValidationLogicTypeDescriptor</Namespace>
+  </ValidationLogicTypeDescriptor>
+  <ValidationLogicTypeDescriptor>
+    <CodeValue>Pseudo-code</CodeValue>
+    <ShortDescription>Pseudo-code</ShortDescription>
+    <Description>The validation logic is pseudo-code or a plain-language description.</Description>
+    <Namespace>uri://ed-fi.org/ValidationLogicTypeDescriptor</Namespace>
+  </ValidationLogicTypeDescriptor>
+</InterchangeDescriptors>

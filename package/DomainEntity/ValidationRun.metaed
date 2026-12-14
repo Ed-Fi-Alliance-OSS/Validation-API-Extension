@@ -1,0 +1,33 @@
+// SPDX-License-Identifier: Apache-2.0
+
+Domain Entity ValidationRun
+    documentation "One execution of a set of validation rules by a validation engine."
+    string RunIdentifier
+        documentation "The identifier of the run within its namespace."
+        is part of identity
+        max length 100
+    shared string EdFi.URI named RunNamespace
+        documentation "The namespace of the organization that operates the validation engine, as a URI."
+        is part of identity
+    datetime RunStartDateTime
+        documentation "The date and time the run started."
+        is required
+    datetime RunFinishDateTime
+        documentation "The date and time the run finished."
+        is optional
+    descriptor ValidationRunStatus
+        documentation "The status of the run."
+        is required
+    shared string EdFi.URI named Host
+        documentation "The base URL of the Ed-Fi API whose data the run evaluated, as published by that API's Discovery API."
+        is optional
+    string ValidationEngine
+        documentation "The validation engine that performed the run."
+        is optional
+        max length 100
+    domain entity ValidationRuleSet
+        documentation "The validation rule set that the run executed, when the run executed a set."
+        is optional
+    domain entity EdFi.EducationOrganization
+        documentation "The education organization that the run was performed for."
+        is optional

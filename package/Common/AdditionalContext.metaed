@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: Apache-2.0
+
+Common AdditionalContext
+    documentation "A name and value used to evaluate a validation rule, giving a client the details behind a validation result."
+    string IdentificationCode
+        documentation "The name of a value used to evaluate the rule, for example the name of a field."
+        is part of identity
+        max length 1024
+    string CustomizationValue
+        documentation "The value used to evaluate the rule."
+        is optional
+        max length 4000

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InterchangeDescriptors xmlns="http://ed-fi.org/6.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ed-fi.org/6.2.0 ../package/MetaEdOutput/EdFiX/Interchange/ValidationAPI-Interchange-Descriptors-Extension.xsd">
+  <ValidationSeverityDescriptor>
+    <CodeValue>Warning</CodeValue>
+    <ShortDescription>Warning</ShortDescription>
+    <Description>The data may be correct but should be reviewed.</Description>
+    <Namespace>uri://ed-fi.org/ValidationSeverityDescriptor</Namespace>
+  </ValidationSeverityDescriptor>
+  <ValidationSeverityDescriptor>
+    <CodeValue>Minor Validation Error</CodeValue>
+    <ShortDescription>Minor Validation Error</ShortDescription>
+    <Description>The data breaks a business rule but does not prevent its use.</Description>
+    <Namespace>uri://ed-fi.org/ValidationSeverityDescriptor</Namespace>
+  </ValidationSeverityDescriptor>
+  <ValidationSeverityDescriptor>
+    <CodeValue>Major Validation Error</CodeValue>
+    <ShortDescription>Major Validation Error</ShortDescription>
+    <Description>The data breaks a business rule and must be corrected before it can be used.</Description>
+    <Namespace>uri://ed-fi.org/ValidationSeverityDescriptor</Namespace>
+  </ValidationSeverityDescriptor>
+</InterchangeDescriptors>

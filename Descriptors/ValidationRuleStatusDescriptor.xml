@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InterchangeDescriptors xmlns="http://ed-fi.org/6.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ed-fi.org/6.2.0 ../package/MetaEdOutput/EdFiX/Interchange/ValidationAPI-Interchange-Descriptors-Extension.xsd">
+  <ValidationRuleStatusDescriptor>
+    <CodeValue>Active</CodeValue>
+    <ShortDescription>Active</ShortDescription>
+    <Description>The rule is in use and validation engines evaluate it.</Description>
+    <Namespace>uri://ed-fi.org/ValidationRuleStatusDescriptor</Namespace>
+  </ValidationRuleStatusDescriptor>
+  <ValidationRuleStatusDescriptor>
+    <CodeValue>Under Analysis</CodeValue>
+    <ShortDescription>Under Analysis</ShortDescription>
+    <Description>The rule is being reviewed or tested and its results may not be reliable.</Description>
+    <Namespace>uri://ed-fi.org/ValidationRuleStatusDescriptor</Namespace>
+  </ValidationRuleStatusDescriptor>
+  <ValidationRuleStatusDescriptor>
+    <CodeValue>Inactive</CodeValue>
+    <ShortDescription>Inactive</ShortDescription>
+    <Description>The rule is not currently evaluated.</Description>
+    <Namespace>uri://ed-fi.org/ValidationRuleStatusDescriptor</Namespace>
+  </ValidationRuleStatusDescriptor>
+  <ValidationRuleStatusDescriptor>
+    <CodeValue>Deprecated</CodeValue>
+    <ShortDescription>Deprecated</ShortDescription>
+    <Description>The rule has been retired and will not be evaluated again.</Description>
+    <Namespace>uri://ed-fi.org/ValidationRuleStatusDescriptor</Namespace>
+  </ValidationRuleStatusDescriptor>
+</InterchangeDescriptors>

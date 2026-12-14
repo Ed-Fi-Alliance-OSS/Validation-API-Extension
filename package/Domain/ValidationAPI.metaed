@@ -1,5 +1,8 @@
 // SPDX-License-Identifier: Apache-2.0
 
 Domain ValidationAPI
-    documentation "TBD"
+    documentation "The Validation API exchanges the results of asynchronous (level 2) data validation between Ed-Fi API hosts and the client applications that submitted the data."
+    domain entity ValidationRule
+    domain entity ValidationRuleSet
+    domain entity ValidationRun
     domain entity ValidationResult

@@ -1,0 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
+
+Descriptor ValidationRuleCategory
+    documentation "The subject-matter category of a validation rule. Examples include: Student Demographics, Special Education, Attendance."
