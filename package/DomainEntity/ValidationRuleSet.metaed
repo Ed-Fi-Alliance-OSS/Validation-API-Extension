@@ -1,0 +1,22 @@
+// SPDX-License-Identifier: Apache-2.0
+
+Domain Entity ValidationRuleSet
+    documentation "A named group of validation rules that are run together, for example nightly student checks or a final certification for a data collection."
+    string RuleSetIdentifier
+        documentation "The identifier of the validation rule set within its namespace."
+        is part of identity
+        max length 100
+    shared string EdFi.URI named RuleSetNamespace
+        documentation "The namespace of the organization that maintains the validation rule set, as a URI."
+        is part of identity
+    string Name
+        documentation "The name of the validation rule set."
+        is required
+        max length 255
+    string Description
+        documentation "What the validation rule set is for and when it is run."
+        is optional
+        max length 4000
+    domain entity ValidationRule
+        documentation "A validation rule in the set. A rule can belong to more than one set, and a set can contain rules from more than one namespace."
+        is required collection

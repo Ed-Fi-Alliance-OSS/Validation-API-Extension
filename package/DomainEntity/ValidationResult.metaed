@@ -1,12 +1,37 @@
 // SPDX-License-Identifier: Apache-2.0
 
-// This is an incomplete placeholder, created for initial testing of the GitHub Actions workflow.
-// Delete this comment once a real entity has been defined.
 Domain Entity ValidationResult
-    documentation "TBD"
-    integer ResultSequenceNumber
-        documentation "TBD"
+    documentation "One issue that a validation rule found about one record in an Ed-Fi API."
+    domain entity ValidationRun
+        documentation "The run that produced the result."
         is part of identity
+    integer ResultSequenceNumber
+        documentation "The number of the validation result within its run, assigned by the validation engine from an increasing sequence when the result is created."
+        is part of identity
+        max value big
+    domain entity ValidationRule
+        documentation "The validation rule that raised the result."
+        is required
+    domain entity EdFi.EducationOrganization
+        documentation "The education organization that the result belongs to, used to authorize and route the result."
+        is required
+    string Resource
+        documentation "The Ed-Fi API resource that the result is about, as its pluralized endpoint path, for example /ed-fi/studentSectionAssociations."
+        is required
+        max length 128
+    string ResourceId
+        documentation "The resource identifier of the record that the result is about."
+        is required
+        max length 255
     domain entity EdFi.Student
-        documentation "TBD"
+        documentation "The student that the result is about, when there is one."
         is optional
+    domain entity EdFi.Staff
+        documentation "The staff member that the result is about, when there is one."
+        is optional
+    shared string EdFi.URI named Namespace
+        documentation "A namespace for further limiting and routing validation results, separate from the namespaces of the rule and the run."
+        is optional
+    common AdditionalContext
+        documentation "The names and values used to evaluate the rule for this result."
+        is optional collection

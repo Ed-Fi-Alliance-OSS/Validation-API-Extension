@@ -1,0 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
+
+Descriptor ValidationRuleStatus
+    documentation "The status of a validation rule. Examples include: Active, Under Analysis, Inactive, Deprecated."

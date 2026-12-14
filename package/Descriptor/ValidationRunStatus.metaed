@@ -1,0 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
+
+Descriptor ValidationRunStatus
+    documentation "The status of a run of validation rules. Examples include: Running, Finished, Stopped-Manual, Stopped-Error, Invalidated."

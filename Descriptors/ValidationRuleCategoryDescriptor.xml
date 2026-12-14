@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<InterchangeDescriptors xmlns="http://ed-fi.org/6.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ed-fi.org/6.2.0 ../package/MetaEdOutput/EdFiX/Interchange/ValidationAPI-Interchange-Descriptors-Extension.xsd">
+  <ValidationRuleCategoryDescriptor>
+    <CodeValue>Student</CodeValue>
+    <ShortDescription>Student</ShortDescription>
+    <Description>Rules about student data, such as demographics, enrollment, programs and attendance.</Description>
+    <Namespace>uri://ed-fi.org/ValidationRuleCategoryDescriptor</Namespace>
+  </ValidationRuleCategoryDescriptor>
+  <ValidationRuleCategoryDescriptor>
+    <CodeValue>Finance</CodeValue>
+    <ShortDescription>Finance</ShortDescription>
+    <Description>Rules about finance data, such as accounts, budgets and expenditures.</Description>
+    <Namespace>uri://ed-fi.org/ValidationRuleCategoryDescriptor</Namespace>
+  </ValidationRuleCategoryDescriptor>
+  <ValidationRuleCategoryDescriptor>
+    <CodeValue>Staff</CodeValue>
+    <ShortDescription>Staff</ShortDescription>
+    <Description>Rules about staff data, such as assignments, credentials and employment.</Description>
+    <Namespace>uri://ed-fi.org/ValidationRuleCategoryDescriptor</Namespace>
+  </ValidationRuleCategoryDescriptor>
+</InterchangeDescriptors>

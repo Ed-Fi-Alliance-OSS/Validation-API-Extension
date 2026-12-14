@@ -1,7 +1,7 @@
 {
   "metaEdProject": {
     "description": "Validation API Extension",
-    "projectVersion": "2.0.0",
+    "projectVersion": "1.0.0",
     "projectName": "EdFiX",
     "projectExtension": "ValidationAPI"
   },

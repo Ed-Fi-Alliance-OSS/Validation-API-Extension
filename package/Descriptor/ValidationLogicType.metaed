@@ -1,0 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
+
+Descriptor ValidationLogicType
+    documentation "The language that a validation rule's logic is written in. Examples include: SQL, Pseudo-code."

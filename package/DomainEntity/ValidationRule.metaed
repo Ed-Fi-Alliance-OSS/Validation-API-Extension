@@ -1,0 +1,42 @@
+// SPDX-License-Identifier: Apache-2.0
+
+Domain Entity ValidationRule
+    documentation "A business rule that a validation engine evaluates against data in an Ed-Fi API."
+    string RuleIdentifier
+        documentation "The identifier of the validation rule within its namespace."
+        is part of identity
+        max length 100
+    shared string EdFi.URI named RuleNamespace
+        documentation "The namespace of the organization that publishes the validation rule, as a URI, for example uri://dpi.wi.gov."
+        is part of identity
+    string Description
+        documentation "What the validation rule checks."
+        is required
+        max length 4000
+    descriptor ValidationRuleStatus
+        documentation "The status of the validation rule, for example whether it is active or retired."
+        is optional
+    descriptor ValidationSeverity
+        documentation "How serious a result of the validation rule is."
+        is optional
+    string ShortDescription
+        documentation "A short form of the description of the validation rule."
+        is optional
+        max length 1024
+    shared string EdFi.URI named HelpUrl
+        documentation "A link to more information about the validation rule and how to resolve its results."
+        is optional
+    descriptor ValidationRuleCategory
+        documentation "The subject-matter category of the validation rule."
+        is optional
+    string ExternalRuleIdentifier
+        documentation "The identifier of the validation rule in another system, such as a state-maintained or community rules repository."
+        is optional
+        max length 100
+    descriptor ValidationLogicType
+        documentation "The language that the validation logic is written in."
+        is optional
+    string ValidationLogic
+        documentation "The code or pseudo-code that finds the records that break the validation rule."
+        is optional
+        max length 4000

@@ -1,0 +1,4 @@
+// SPDX-License-Identifier: Apache-2.0
+
+Descriptor ValidationSeverity
+    documentation "How serious a result of a validation rule is. Examples include: Warning, Minor Validation Error, Major Validation Error."
